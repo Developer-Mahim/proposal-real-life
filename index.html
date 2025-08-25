@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Plan: RealLife.biz Enhancement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .tab-active {
+            border-color: #D1BFA6;
+            color: #1a202c;
+            background-color: #F5F1ED;
+        }
+        .tab-inactive {
+            border-color: transparent;
+            color: #718096;
+        }
+        .content-section {
+            display: none;
+        }
+        .content-section.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+    <!-- Chosen Palette: Warm Neutrals (Beige, Charcoal, Gold Accent) -->
+    <!-- Application Structure Plan: A tabbed, single-page application structure was chosen to provide a clear, non-linear way for users to explore the distinct components of the project plan (Website, Imagery, Social Media). This task-oriented design is more intuitive than a long scrolling document. The main navigation controls high-level sections, while nested tabs within 'Website Enhancement' allow for detailed exploration of each page mockup. This hierarchical structure enhances usability by breaking down complex information into digestible, user-controlled segments. -->
+    <!-- Visualization & Content Choices: Report Info: Website Layouts -> Goal: Organize & Inform -> Viz/Presentation Method: Interactive nested tabs with HTML/CSS wireframe mockups -> Interaction: User clicks to switch between Homepage, Project, and Contact page designs -> Justification: This method makes the abstract layout descriptions tangible and easy to compare, providing a clearer vision of the final product than plain text. Report Info: Image Editing Process -> Goal: Inform & Compare -> Viz/Presentation Method: A 3-step visual diagram using HTML/CSS -> Interaction: Static visual guide -> Justification: Clearly visualizes the value-add of the editing process in a simple, universally understood format. Report Info: Social Media Posts -> Goal: Inform & Organize -> Viz/Presentation Method: Styled HTML cards mimicking social media post layouts -> Interaction: Static visual examples -> Justification: Presents the creative concepts in a familiar, real-world context, making them immediately understandable. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+</head>
+<body class="bg-[#FDFBF8] text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8 max-w-7xl">
+
+        <header class="text-center mb-10">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-900">AI-Enhanced Project Plan</h1>
+            <p class="text-lg text-gray-600 mt-2">A Modern Vision for <span class="font-semibold text-[#B89E81]">RealLife.biz</span></p>
+        </header>
+
+        <nav class="flex justify-center border-b border-gray-200 mb-8">
+            <button data-tab="overview" class="main-tab tab-active text-sm sm:text-base font-medium py-3 px-4 sm:px-6 border-b-2 transition-colors duration-300">Overview</button>
+            <button data-tab="website" class="main-tab tab-inactive text-sm sm:text-base font-medium py-3 px-4 sm:px-6 border-b-2 transition-colors duration-300">Website</button>
+            <button data-tab="images" class="main-tab tab-inactive text-sm sm:text-base font-medium py-3 px-4 sm:px-6 border-b-2 transition-colors duration-300">Imagery</button>
+            <button data-tab="social" class="main-tab tab-inactive text-sm sm:text-base font-medium py-3 px-4 sm:px-6 border-b-2 transition-colors duration-300">Social</button>
+        </nav>
+
+        <main>
+            <section id="overview" class="content-section active fade-in">
+                <div class="text-center mb-12">
+                     <h2 class="text-2xl font-semibold text-gray-900 mb-3">Project Objective</h2>
+                     <p class="max-w-3xl mx-auto text-gray-600">To enhance the RealLife.biz online presence by modernizing the website, professionalizing imagery, and creating engaging social media content. The core principles are **reproducibility** and **modifiability**, empowering your team for long-term success.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <h3 class="font-semibold text-lg text-[#B89E81] mb-2">Reproducibility</h3>
+                        <p class="text-gray-600 text-sm">All AI tools, prompts, and processes will be documented, enabling your team to replicate the creative workflow for future assets.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <h3 class="font-semibold text-lg text-[#B89E81] mb-2">Modifiability</h3>
+                        <p class="text-gray-600 text-sm">Final deliverables are custom-designed for easy modification without specialized AI knowledge, ensuring flexibility and control.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <h3 class="font-semibold text-lg text-[#B89E81] mb-2">Professionalism</h3>
+                        <p class="text-gray-600 text-sm">A cohesive, high-quality design language will be applied across all digital platforms to reflect your luxury brand identity.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="website" class="content-section fade-in">
+                 <div class="text-center mb-8">
+                     <h2 class="text-2xl font-semibold text-gray-900 mb-3">Task 1: Website Enhancement</h2>
+                     <p class="max-w-3xl mx-auto text-gray-600">Modernizing key pages to create a clean, luxurious, and professional aesthetic that reflects the high-end real estate focus in Mallorca.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                    <div class="flex justify-center border-b border-gray-200 mb-6">
+                        <button data-subtab="homepage" class="sub-tab website-tab tab-active text-sm font-medium py-2 px-4 border-b-2">Homepage</button>
+                        <button data-subtab="project" class="sub-tab website-tab tab-inactive text-sm font-medium py-2 px-4 border-b-2">Project Page</button>
+                        <button data-subtab="contact" class="sub-tab website-tab tab-inactive text-sm font-medium py-2 px-4 border-b-2">Contact Page</button>
+                    </div>
+                    <div id="homepage" class="sub-content website-content active">
+                        <h4 class="font-semibold text-lg mb-4 text-center">Homepage Concept</h4>
+                        <div class="bg-gray-50 p-4 rounded-md mb-6 text-sm text-gray-700">
+                            <p class="font-mono text-xs text-gray-500 mb-2">Midjourney Prompt:</p>
+                            <code>UI/UX design for a luxury real estate website homepage, focused on properties in Mallorca. Hero section with a stunning, full-screen video... minimalist and elegant interface... palette of warm neutrals, deep blues, and gold accents...</code>
+                        </div>
+                        <div class="border border-gray-200 rounded-lg p-4 bg-white">
+                            <div class="h-8 bg-gray-100 rounded-t-md flex items-center px-4 justify-between">
+                                <span class="text-xs font-medium">RealLife.biz</span>
+                                <div class="flex space-x-4 text-xs"><span>Projects</span><span>About</span><span>Contact</span></div>
+                            </div>
+                            <div class="h-48 bg-gray-200 flex items-center justify-center flex-col text-center">
+                                <h1 class="text-xl font-bold text-gray-700">Your Life, Redefined.</h1>
+                                <p class="text-xs text-gray-600 mt-1">Extraordinary Homes in Mallorca.</p>
+                                <div class="mt-4 px-4 py-1 bg-[#D1BFA6] text-white text-xs rounded-full">Explore Portfolio</div>
+                            </div>
+                            <div class="p-4 grid grid-cols-3 gap-4">
+                                <div class="h-24 bg-gray-200 rounded"></div>
+                                <div class="h-24 bg-gray-200 rounded"></div>
+                                <div class="h-24 bg-gray-200 rounded"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="project" class="sub-content website-content">
+                        <h4 class="font-semibold text-lg mb-4 text-center">Project Page Concept</h4>
+                        <div class="bg-gray-50 p-4 rounded-md mb-6 text-sm text-gray-700">
+                            <p class="font-mono text-xs text-gray-500 mb-2">Midjourney Prompt:</p>
+                            <code>Web page design for a single luxury property listing... large, high-resolution photo gallery at the top... Below, a two-column layout... sticky agent contact form... Clean, airy design, lots of white space.</code>
+                        </div>
+                        <div class="border border-gray-200 rounded-lg p-4 bg-white">
+                            <div class="h-32 bg-gray-200 rounded-t-md"></div>
+                            <div class="flex p-4 gap-4">
+                                <div class="w-2/3">
+                                    <div class="h-4 bg-gray-300 rounded w-3/4 mb-2"></div>
+                                    <div class="h-3 bg-gray-200 rounded w-full mb-1"></div>
+                                    <div class="h-3 bg-gray-200 rounded w-full mb-1"></div>
+                                    <div class="h-3 bg-gray-200 rounded w-1/2"></div>
+                                </div>
+                                <div class="w-1/3 h-24 bg-gray-100 rounded"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="contact" class="sub-content website-content">
+                        <h4 class="font-semibold text-lg mb-4 text-center">Contact Page Concept</h4>
+                        <div class="bg-gray-50 p-4 rounded-md mb-6 text-sm text-gray-700">
+                            <p class="font-mono text-xs text-gray-500 mb-2">Midjourney Prompt:</p>
+                            <code>UI design for a professional 'Contact Us' page. Minimalist and clean. Left side features a simple contact form... Right side features an interactive map... Use a professional, serif font for headings.</code>
+                        </div>
+                        <div class="border border-gray-200 rounded-lg p-4 bg-white flex gap-4 h-48">
+                            <div class="w-1/2 p-2">
+                                <div class="h-4 bg-gray-300 rounded w-1/2 mb-3"></div>
+                                <div class="h-6 bg-gray-100 rounded w-full mb-2"></div>
+                                <div class="h-6 bg-gray-100 rounded w-full mb-2"></div>
+                                <div class="h-10 bg-gray-100 rounded w-full"></div>
+                            </div>
+                            <div class="w-1/2 bg-gray-200 rounded"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="images" class="content-section fade-in">
+                <div class="text-center mb-8">
+                     <h2 class="text-2xl font-semibold text-gray-900 mb-3">Task 2: Image Professionalization</h2>
+                     <p class="max-w-3xl mx-auto text-gray-600">A repeatable 3-step workflow to enhance, upscale, and refine all visual assets, ensuring a consistent, high-quality brand image.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="flex flex-col md:flex-row items-center justify-around gap-4">
+                        <div class="text-center">
+                            <div class="w-32 h-32 bg-gray-200 rounded-lg flex items-center justify-center mb-3">
+                                <p class="text-gray-500 text-sm">Original Image</p>
+                            </div>
+                            <h4 class="font-semibold">Step 1: Upscale</h4>
+                            <p class="text-xs text-gray-500">Topaz Photo AI</p>
+                        </div>
+                        <div class="text-4xl text-gray-300 hidden md:block">&rarr;</div>
+                        <div class="text-4xl text-gray-300 md:hidden">&darr;</div>
+                        <div class="text-center">
+                            <div class="w-32 h-32 bg-gray-300 rounded-lg flex items-center justify-center mb-3">
+                                <p class="text-gray-600 text-sm">Enhanced Colors</p>
+                            </div>
+                            <h4 class="font-semibold">Step 2: Enhance</h4>
+                            <p class="text-xs text-gray-500">Photoshop / Lightroom</p>
+                        </div>
+                        <div class="text-4xl text-gray-300 hidden md:block">&rarr;</div>
+                        <div class="text-4xl text-gray-300 md:hidden">&darr;</div>
+                        <div class="text-center">
+                            <div class="w-32 h-32 bg-gray-400 rounded-lg flex items-center justify-center mb-3">
+                               <p class="text-white text-sm">Polished Final</p>
+                            </div>
+                            <h4 class="font-semibold">Step 3: Refine</h4>
+                            <p class="text-xs text-gray-500">Photoshop AI Fill</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="social" class="content-section fade-in">
+                <div class="text-center mb-8">
+                     <h2 class="text-2xl font-semibold text-gray-900 mb-3">Task 3: Social Media Creation</h2>
+                     <p class="max-w-3xl mx-auto text-gray-600">Developing three distinct and modifiable social media templates in Canva to showcase properties, lifestyle, and the brand story.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="h-48 bg-gray-300 flex items-end p-4">
+                            <p class="text-white text-sm bg-black bg-opacity-40 p-2 rounded">Discover Son Vida Serenity...</p>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="font-semibold text-gray-800">Post 1: Project Spotlight</h4>
+                            <p class="text-sm text-gray-600 mt-1">Highlights a single, stunning property with a captivating image and essential details.</p>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="h-48 bg-gray-300 flex items-center justify-center">
+                            <p class="text-gray-700 text-lg font-bold">The Art of Living</p>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="font-semibold text-gray-800">Post 2: Lifestyle Feature</h4>
+                            <p class="text-sm text-gray-600 mt-1">Uses a carousel to tell a story about the lifestyle associated with a property.</p>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden">
+                        <div class="h-48 bg-gray-300 flex items-center justify-center p-4">
+                             <div class="text-center text-white bg-black bg-opacity-40 p-3 rounded">
+                                <p class="font-bold">We Build Lifestyles.</p>
+                             </div>
+                        </div>
+                        <div class="p-4">
+                            <h4 class="font-semibold text-gray-800">Post 3: Brand Story</h4>
+                            <p class="text-sm text-gray-600 mt-1">Reinforces the brand's mission and values with an aspirational image and quote.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mainTabs = document.querySelectorAll('.main-tab');
+            const contentSections = document.querySelectorAll('.content-section');
+            const websiteTabs = document.querySelectorAll('.website-tab');
+            const websiteContent = document.querySelectorAll('.website-content');
+
+            function switchTabs(tabs, contents, clickedTab, activeClass, inactiveClass) {
+                const tabId = clickedTab.dataset.tab || clickedTab.dataset.subtab;
+
+                tabs.forEach(tab => {
+                    if ((tab.dataset.tab || tab.dataset.subtab) === tabId) {
+                        tab.classList.remove(inactiveClass);
+                        tab.classList.add(activeClass);
+                    } else {
+                        tab.classList.remove(activeClass);
+                        tab.classList.add(inactiveClass);
+                    }
+                });
+
+                contents.forEach(content => {
+                    if (content.id === tabId) {
+                        content.classList.add('active');
+                    } else {
+                        content.classList.remove('active');
+                    }
+                });
+            }
+
+            mainTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    switchTabs(mainTabs, contentSections, tab, 'tab-active', 'tab-inactive');
+                });
+            });
+
+            websiteTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    switchTabs(websiteTabs, websiteContent, tab, 'tab-active', 'tab-inactive');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
